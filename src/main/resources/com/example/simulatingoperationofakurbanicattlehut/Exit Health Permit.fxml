@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.vetdashboardview.ExitHealthPermitController">
+   <children>
+      <ComboBox fx:id="g7CattleCombo" layoutX="38.0" layoutY="33.0" prefWidth="150.0" promptText="Cattle ID" />
+      <TextField fx:id="g7ReceiptField" layoutX="39.0" layoutY="77.0" prefHeight="25.0" prefWidth="198.0" text="Receipt ID" />
+      <Button layoutX="38.0" layoutY="116.0" mnemonicParsing="false" onAction="#handleG7IssuePermit" text="Issue Exit Permit" />
+      <TextArea fx:id="g7PermitArea" layoutX="38.0" layoutY="153.0" prefHeight="89.0" prefWidth="429.0" text="Permit Output" />
+   </children>
+</AnchorPane>

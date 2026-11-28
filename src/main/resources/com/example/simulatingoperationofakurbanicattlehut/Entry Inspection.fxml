@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="501.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.vetdashboardview.EntryInspectionController">
+   <children>
+      <TextField fx:id="g1BatchField" layoutX="206.0" layoutY="23.0" text="Batch ID" />
+      <Button layoutX="56.0" layoutY="81.0" mnemonicParsing="false" onAction="#handleG1FetchBatch" prefHeight="41.0" prefWidth="142.0" text="Fetch Batch Cattle" />
+      <TableView fx:id="g1CattleTable" layoutX="82.0" layoutY="148.0" prefHeight="125.0" prefWidth="453.0">
+        <columns>
+          <TableColumn fx:id="g1ColId" prefWidth="75.0" text="Id" />
+          <TableColumn fx:id="g1ColTag" prefWidth="75.0" text="Tag" />
+            <TableColumn fx:id="g1ColBreed" prefWidth="75.0" text="Breed" />
+            <TableColumn fx:id="g1ColTemp" prefWidth="75.0" text="Temp" />
+            <TableColumn fx:id="g1ColObs" prefWidth="75.0" text="Obs" />
+            <TableColumn fx:id="g1ColStatus" prefWidth="75.0" text="Status" />
+        </columns>
+      </TableView>
+      <TextField fx:id="g1TempField" layoutX="56.0" layoutY="312.0" prefHeight="41.0" prefWidth="149.0" text="Body Temp" />
+      <TextField fx:id="g1NotesField" layoutX="56.0" layoutY="373.0" prefHeight="41.0" prefWidth="149.0" text="Physical Notes" />
+      <Button layoutX="95.0" layoutY="432.0" mnemonicParsing="false" onAction="#handleG1SubmitInspection" text="Submit Inspection" />
+      <Label fx:id="g1StatusLabel" layoutX="68.0" layoutY="470.0" prefHeight="25.0" prefWidth="58.0" text="Status" />
+   </children>
+</AnchorPane>
