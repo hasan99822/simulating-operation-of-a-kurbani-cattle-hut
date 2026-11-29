@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulatingoperationofakurbanicattlehut.controller.BuyerRegistrationController">
+   <children>
+      <TextField fx:id="FullNameTF" layoutX="204.0" layoutY="76.0" />
+      <TextField fx:id="PhoneNumberTF" layoutX="204.0" layoutY="128.0" />
+      <TextField fx:id="EmailTF" layoutX="204.0" layoutY="180.0" />
+      <Text layoutX="103.0" layoutY="93.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Full Name" />
+      <Text layoutX="104.0" layoutY="145.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Phone Number" />
+      <Text layoutX="104.0" layoutY="198.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Email" />
+      <Text layoutX="103.0" layoutY="254.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Password" />
+      <Text layoutX="96.0" layoutY="306.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Confirm Password" />
+      <PasswordField fx:id="ConfirmPasswordPF" layoutX="205.0" layoutY="289.0" />
+      <PasswordField fx:id="PasswordPF" layoutX="205.0" layoutY="237.0" />
+      <Button layoutX="185.0" layoutY="325.0" mnemonicParsing="false" onAction="#registerOA" text="Register" />
+      <Label fx:id="StatusLabel" layoutX="238.0" layoutY="360.0" />
+      <Label layoutX="191.0" layoutY="23.0" text="Buyer Registration" />
+   </children>
+</AnchorPane>

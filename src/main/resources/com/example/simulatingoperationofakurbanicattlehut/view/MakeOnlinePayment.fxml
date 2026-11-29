@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulatingoperationofakurbanicattlehut.controller.MakeOnlinePaymentController">
+   <children>
+      <TextField fx:id="OrderIdTF" layoutX="199.0" layoutY="33.0" />
+      <TextField fx:id="accountNumberTF" layoutX="199.0" layoutY="105.0" />
+      <TextField fx:id="amountTF" layoutX="199.0" layoutY="145.0" />
+      <ComboBox fx:id="paymentMethodCMB" layoutX="198.0" layoutY="68.0" prefWidth="150.0" />
+      <Button layoutX="173.0" layoutY="200.0" mnemonicParsing="false" onAction="#payNowOA" text="Pay Now" />
+      <TextArea fx:id="receiptTA" layoutX="170.0" layoutY="239.0" prefHeight="82.0" prefWidth="208.0" />
+      <Label fx:id="statusLabel" layoutX="225.0" layoutY="341.0" />
+      <Text layoutX="94.0" layoutY="252.0" strokeType="OUTSIDE" strokeWidth="0.0" text="receipt" />
+      <Text layoutX="96.0" layoutY="164.0" strokeType="OUTSIDE" strokeWidth="0.0" text="amount" />
+      <Text layoutX="96.0" layoutY="122.0" strokeType="OUTSIDE" strokeWidth="0.0" text="account Number" />
+      <Text layoutX="96.0" layoutY="85.0" strokeType="OUTSIDE" strokeWidth="0.0" text="payment Method" />
+      <Text layoutX="96.0" layoutY="50.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Order ID" />
+   </children>
+</AnchorPane>
