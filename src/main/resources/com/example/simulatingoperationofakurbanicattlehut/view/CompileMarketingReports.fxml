@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulatingoperationofakurbanicattlehut.controller.CompileMarketingReportsController">
+   <children>
+      <Button layoutX="203.0" layoutY="43.0" mnemonicParsing="false" onAction="#GenerateReportOA" text="Generate Report" />
+      <TextArea fx:id="reportTextArea" layoutX="181.0" layoutY="82.0" prefHeight="119.0" prefWidth="294.0" />
+      <Text layoutX="102.0" layoutY="101.0" strokeType="OUTSIDE" strokeWidth="0.0" text="report" />
+      <Label fx:id="statusLabel" layoutX="219.0" layoutY="237.0" />
+   </children>
+</AnchorPane>

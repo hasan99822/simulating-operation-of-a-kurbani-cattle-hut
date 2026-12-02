@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulatingoperationofakurbanicattlehut.controller.AnalyzePromotionEngagementController">
+   <children>
+      <Button layoutX="177.0" layoutY="37.0" mnemonicParsing="false" onAction="#refreshMetricsOA" text="Refresh Metrics" />
+      <TableView fx:id="Tableview" layoutX="114.0" layoutY="82.0" prefHeight="200.0" prefWidth="370.0">
+        <columns>
+          <TableColumn fx:id="offerIdTC" prefWidth="75.0" text="Offer ID" />
+          <TableColumn fx:id="offerTypeTC" prefWidth="75.0" text="Offer Type" />
+            <TableColumn fx:id="viewsTC" prefWidth="75.0" text="Views" />
+            <TableColumn fx:id="clicksTC" prefWidth="75.0" text="Clicks" />
+            <TableColumn fx:id="rateTC" prefWidth="75.0" text="Rate (%)" />
+        </columns>
+      </TableView>
+      <Label fx:id="StatusLabel" layoutX="229.0" layoutY="293.0" />
+   </children>
+</AnchorPane>
