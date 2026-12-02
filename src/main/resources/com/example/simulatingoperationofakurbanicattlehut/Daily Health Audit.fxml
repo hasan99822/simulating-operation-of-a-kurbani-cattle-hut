@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="521.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.vetdashboardview.DailyHealthAuditController">
+   <children>
+      <Button layoutX="58.0" layoutY="39.0" mnemonicParsing="false" onAction="#handleG8PreviewAudit" prefHeight="36.0" prefWidth="149.0" text="Generate Summary" />
+      <Button layoutX="58.0" layoutY="104.0" mnemonicParsing="false" onAction="#handleG8LockAudit" prefHeight="36.0" prefWidth="149.0" text="Lock &amp; Submit Audit" />
+      <TextArea fx:id="g8AuditPreviewArea" layoutX="58.0" layoutY="151.0" prefHeight="110.0" prefWidth="237.0" text="Preview" />
+      <TableView fx:id="g8AuditTable" layoutX="86.0" layoutY="277.0" prefHeight="134.0" prefWidth="454.0">
+        <columns>
+          <TableColumn fx:id="g8ColAuditId" prefWidth="75.0" text="AuditId" />
+          <TableColumn fx:id="g8ColDate" prefWidth="75.0" text="Date" />
+            <TableColumn fx:id="g8ColInsp" prefWidth="75.0" text="Insp" />
+            <TableColumn fx:id="g8ColApp" prefWidth="75.0" text="App" />
+            <TableColumn fx:id="g8ColQuar" prefWidth="75.0" text="Quar" />
+            <TableColumn fx:id="g8ColRej" prefWidth="75.0" text="Rej" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

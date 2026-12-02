@@ -4,10 +4,10 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.example</groupId>
-    <artifactId>simulating-operation-of-a-kurbani-cattle-hut</artifactId>
+    <groupId>CSE213</groupId>
+    <artifactId>1822119_CSE213_Project</artifactId>
     <version>1.0-SNAPSHOT</version>
-    <name>simulating-operation-of-a-kurbani-cattle-hut</name>
+    <name>1822119_CSE213_Project</name>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -61,8 +61,7 @@
                         <!-- Default configuration for running with: mvn clean javafx:run -->
                         <id>default-cli</id>
                         <configuration>
-                            <mainClass>
-                                com.example.simulatingoperationofakurbanicattlehut/com.example.simulatingoperationofakurbanicattlehut.HelloApplication
+                            <mainClass>cse213._822119_cse213_project/cse213._822119_cse213_project.HelloApplication
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
