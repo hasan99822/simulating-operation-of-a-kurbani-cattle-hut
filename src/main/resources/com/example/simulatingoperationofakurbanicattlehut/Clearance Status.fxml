@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="477.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.vetdashboardview.ClearanceStatusController">
+   <children>
+      <ComboBox fx:id="g3CattleCombo" layoutX="35.0" layoutY="56.0" prefWidth="150.0" promptText="Cattle ID" />
+      <ComboBox fx:id="g3StatusCombo" layoutX="35.0" layoutY="102.0" prefWidth="150.0" promptText="Status" />
+      <TextField fx:id="g3ReasonField" layoutX="36.0" layoutY="150.0" prefHeight="83.0" prefWidth="194.0" text="Reason" />
+      <TextField fx:id="g3PenField" layoutX="35.0" layoutY="252.0" text="Pen ID" />
+      <Button layoutX="36.0" layoutY="290.0" mnemonicParsing="false" onAction="#handleG3AssignClearance" text="Assign Clearance" />
+      <TextArea fx:id="g3PassOutput" layoutX="33.0" layoutY="333.0" prefHeight="115.0" prefWidth="475.0" text="Pass Output" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.vetdashboardview.CertificateVerificationController">
+   <children>
+      <TextField fx:id="g2CertQrField" layoutX="41.0" layoutY="41.0" text="Cert QR / Cattle ID" />
+      <Button layoutX="81.0" layoutY="87.0" mnemonicParsing="false" onAction="#handleG2VerifyCert" text="Verify" />
+      <TextArea fx:id="g2ResultArea" layoutX="41.0" layoutY="152.0" prefHeight="97.0" prefWidth="260.0" text="Output" />
+   </children>
+</AnchorPane>

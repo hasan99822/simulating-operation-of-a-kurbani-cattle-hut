@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.securitydashboardview.ExitGateVerificationController">
+   <children>
+      <TextField fx:id="g2BarcodeField" layoutX="32.0" layoutY="35.0" text="Exit Barcode" />
+      <Button layoutX="32.0" layoutY="88.0" mnemonicParsing="false" onAction="#handleG2VerifyExitSlip" prefHeight="33.0" prefWidth="87.0" text="Verify Slip" />
+      <Button layoutX="32.0" layoutY="140.0" mnemonicParsing="false" onAction="#handleG2OpenBarrier" prefHeight="33.0" prefWidth="111.0" text="Open Gate Barrier" />
+      <TextArea fx:id="g2ExitDetailsArea" layoutX="32.0" layoutY="184.0" prefHeight="125.0" prefWidth="252.0" text="Details" />
+   </children>
+</AnchorPane>
